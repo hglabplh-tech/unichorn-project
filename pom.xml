@@ -8,15 +8,15 @@
   <modules>
     <module>unichorn-core</module>
     <module>unichorn-gui-fx</module>
-      <module>unichorn-responder</module>
-      <module>unichorn-pkcs11</module>
+    <module>unichorn-responder</module>
+    <module>unichorn-pkcs11</module>
   </modules>
   <name>unichorn-project</name>
 
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <maven.compiler.source>14</maven.compiler.source>
-    <maven.compiler.target>14</maven.compiler.target>
+    <maven.compiler.source>17</maven.compiler.source>
+    <maven.compiler.target>17</maven.compiler.target>
   </properties>
   <dependencyManagement>
     <dependencies>
