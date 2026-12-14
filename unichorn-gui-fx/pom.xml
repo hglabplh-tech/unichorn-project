@@ -196,7 +196,7 @@
                 <configuration>
 
                     <!-- executable JAR file is built by default (not optional at this stage) -->
-                    <mainClass>org.harald.security.fx.SecHarry</mainClass>
+                    <mainClass>io.github.hglabplh_tech.security.fx.SecHarry</mainClass>
 
                     <!-- optionally override settings (such as jar file name, html file, etc) -->
                     <jarFileName>fx-unichorn.jar</jarFileName>
